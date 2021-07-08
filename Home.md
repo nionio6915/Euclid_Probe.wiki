@@ -14,6 +14,6 @@ Testing has shown that other switches of the same package size will work and the
 
 The operating temperature range of most mainstream switches of this class are 80°C, so theoretically the probe should function in a heated chamber of 60°C.  
 
-![CC-BY-NC-SA](/images/88x31.png)</br>
+![CC-BY-NC-SA](https://github.com/nionio6915/Euclid_Probe/blob/main/images/88x31.png)</br>
 **Creative Commons Attribution- NonCommercial - ShareAlike  
 CC BY-NC-SA**  
